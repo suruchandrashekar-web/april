@@ -1,0 +1,71 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+}
+
+
+
+
+.container{
+    width: 100%;
+    height: 900px;
+    border: 2px solid black;
+   
+
+}
+.nav{
+    width: 100%;
+    height: 60px;
+    border: 2px solid black;
+    display: flex;
+}
+.navinner{
+    width: 600px;
+    height: 60px;
+    border: 2px solid black;
+    position: relative;
+    left: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.flipkart{
+ width: 140px;
+ height: 30px;
+ border:2px solid black;
+ border-radius: 10px;
+}
+.navsecond{
+    width: 400px;
+    height: 60px;
+    border: 2px solid black;
+    position: relative;
+    left:400px
+}
+.frist{
+    background-color: yellow;
+    font-size: 25px;
+    
+    
+}
+.second{
+    background-color: gainsboro;
+    font-size: 25px;
+}
+.third{
+    background-color: gainsboro;
+    font-size: 25px;
+}
+.fourth{
+    background-color: gainsboro;
+    font-size: 25px;
+}
+.search{
+   width: 100%;
+   height: 60px;
+   border: 2px solid black;
+   display: felx;
+   background-color: red;
+}
